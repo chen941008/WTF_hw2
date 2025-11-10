@@ -1,0 +1,1 @@
+用自己的Gemini api key替代程式中的key
